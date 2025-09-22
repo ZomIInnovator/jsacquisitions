@@ -1,0 +1,5 @@
+node_module
+logs/
+drizzle/
+*.log
+package-lock.json
