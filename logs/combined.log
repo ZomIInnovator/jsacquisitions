@@ -1,0 +1,31 @@
+{"level":"info","message":"Hello from Acquisitions!","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [23/Sep/2025:01:28:16 +0000] \"GET / HTTP/1.1\" 304 - \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [23/Sep/2025:01:28:16 +0000] \"GET /favicon.ico HTTP/1.1\" 404 150 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [23/Sep/2025:01:28:25 +0000] \"GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1\" 404 187 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [23/Sep/2025:01:28:36 +0000] \"GET /favicon.ico HTTP/1.1\" 404 150 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"","service":"acquisitions-api"}
+{"level":"info","message":"Hello from Acquisitions!","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [23/Sep/2025:01:43:14 +0000] \"GET / HTTP/1.1\" 304 - \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [23/Sep/2025:01:43:14 +0000] \"GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1\" 404 187 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"","service":"acquisitions-api"}
+{"level":"info","message":"Hello from Acquisitions!","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [23/Sep/2025:01:57:08 +0000] \"GET / HTTP/1.1\" 200 23 \"-\" \"HTTPie\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [23/Sep/2025:02:21:38 +0000] \"GET /api HTTP/1.1\" 200 42 \"-\" \"HTTPie\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [23/Sep/2025:02:21:48 +0000] \"GET /health HTTP/1.1\" 200 54 \"-\" \"HTTPie\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [23/Sep/2025:03:40:41 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 400 59 \"-\" \"HTTPie\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [23/Sep/2025:03:44:11 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 400 92 \"-\" \"HTTPie\"","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [23/Sep/2025:03:45:32 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 400 92 \"-\" \"HTTPie\"","service":"acquisitions-api"}
+{"level":"info","message":"User registered successfully: contact@jsmastery.com","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [23/Sep/2025:03:45:48 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 201 108 \"-\" \"HTTPie\"","service":"acquisitions-api"}
+{"level":"info","message":"User admin@jsmastery.com created successfully","service":"acquisitions-api"}
+{"level":"error","message":"Signup error res.cookies is not a function","service":"acquisitions-api","stack":"TypeError: res.cookies is not a function\n    at Object.set (file:///Users/dilg_rictu9/Documents/devops/jsacquisitions/src/utils/cookies.js:11:13)\n    at signup (file:///Users/dilg_rictu9/Documents/devops/jsacquisitions/src/controllers/auth.controller.js:26:17)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"}
+{"level":"info","message":"::1 - - [23/Sep/2025:04:17:33 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 500 508 \"-\" \"HTTPie\"","service":"acquisitions-api"}
+{"level":"error","message":"Error creating the user: Error: User already exists","service":"acquisitions-api"}
+{"level":"error","message":"Signup error User already exists","service":"acquisitions-api","stack":"Error: User already exists\n    at createUser (file:///Users/dilg_rictu9/Documents/devops/jsacquisitions/src/services/auth.service.js:20:49)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async signup (file:///Users/dilg_rictu9/Documents/devops/jsacquisitions/src/controllers/auth.controller.js:22:22)"}
+{"level":"info","message":"::1 - - [23/Sep/2025:04:25:50 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 500 508 \"-\" \"HTTPie\"","service":"acquisitions-api"}
+{"level":"info","message":"User admin@jsmastery.com created successfully","service":"acquisitions-api"}
+{"level":"info","message":"User registered successfully: admin@jsmastery.com","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [23/Sep/2025:04:26:26 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 201 105 \"-\" \"HTTPie\"","service":"acquisitions-api"}
+{"level":"info","message":"User admin@jsmastery.com authenticated successfully","service":"acquisitions-api"}
+{"level":"info","message":"User signed in successfully: admin@jsmastery.com","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [23/Sep/2025:05:45:01 +0000] \"POST /api/auth/sign-in HTTP/1.1\" 200 108 \"-\" \"HTTPie\"","service":"acquisitions-api"}
+{"level":"info","message":"User signed out successfully","service":"acquisitions-api"}
+{"level":"info","message":"::1 - - [23/Sep/2025:05:45:44 +0000] \"POST /api/auth/sign-out HTTP/1.1\" 200 33 \"-\" \"HTTPie\"","service":"acquisitions-api"}
